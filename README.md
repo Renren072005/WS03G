@@ -1,1 +1,1 @@
-Remove the "-master"
+Remove the "-master" after downloading the files
