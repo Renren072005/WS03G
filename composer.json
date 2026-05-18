@@ -1,0 +1,16 @@
+{
+    "name": "kennethfalla/ws03-php",
+    "description": "Job Listing PHP Project",
+    "authors": [
+        {
+            "name": "Kenneth Falla",
+            "email": "kennnethfalla@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Framework\\": "Framework/",
+            "App\\": "App/"
+        }
+    }
+}
